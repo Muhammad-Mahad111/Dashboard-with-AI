@@ -712,7 +712,7 @@ function SettingsPage({ userName, onSaveName }) {
 export default function App() {
   const [activePage, setActivePage] = useState("overview");
   const [sidebarOpen, setSidebarOpen] = useState(false);
-  const [userName, setUserName] = useState("Alex Morgan");
+  const [userName, setUserName] = useState("Muhammad_Mahad");
   const [searchText, setSearchText] = useState("");
   const [period, setPeriod] = useState("7 days");
   const [activities, setActivities] = useState(startingActivities);
